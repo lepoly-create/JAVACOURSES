@@ -1,0 +1,54 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package cli;
+
+import java.util.Arrays;
+
+/**
+ *
+ * @author amega
+ */
+public class ParseurCommande {
+    public Commande parser(String strCommande){
+        String[] tbCmd = strCommande.trim().split(" ");
+        String premierMot= tbCmd[0].toUpperCase(); 
+        
+        Commande commande;
+        
+        switch (premierMot){
+            case "EXIT" : 
+                commande = new CmQuitter(); // on crée des objets spécifiquement à chaque option voulu 
+                break;
+            case "HELP":
+                commande = new CmAide();
+                break;
+            case "ETU":
+                commande = new CmParcoursListerEtudiants();
+                break;
+            case "PARCOURS-CREER":
+                commande = new CmParcoursCreer();
+                break;
+            case "PARCOURS-AFFICHER":
+                commande = new CmParcoursAfficher();
+                break;
+            case "ETUDIANT-CREER":
+                commande = new CmEtudiantCreer();
+                break;
+            case "ETUDIANT-AFFICHER":
+                commande = new CmEtudiantAfficher();
+                break;
+                       
+                       
+            default:
+                commande = new CmInconnue();
+        }
+        if(tbCmd.length > 1){
+            String [] parametres = Arrays.copyOfRange(tbCmd, 1, tbCmd.length); // ça permet de prendre de sous tableau dans un tableau en faite
+            commande.setParametres(parametres);// chaque class fille verra comment traiter celà ;  à faire traiter le cas où la suite 
+        }
+        
+        return commande;
+    }
+}
