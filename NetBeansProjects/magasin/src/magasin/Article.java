@@ -29,7 +29,7 @@ public class Article {
                 "mais je ne dois pas à aucun cas dépassé cette limite "+this.stock_securité ;
     }
     
-    public int getReference (){
+    /*public int getReference (){
         return this.référence;
     }
     public void set(int référence){
@@ -52,7 +52,7 @@ public class Article {
     }
     public void set(int référence){
         this.référence=référence;
-    }
+    }*/
     
     
 }

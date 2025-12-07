@@ -56,10 +56,37 @@ public class Etudiant {
         this.dateNaissance = dateNaissance;
     }
     
-        public static String getHeaders(){
-        return "N° \t Identifiant \t Numero de Carte ";
+    public static void afficherIndice(int nbre){
+               int i = 1;
+        System.out.println(getHeader());
+        for(Etudiant e : listeEtudiants){
+            if (i == nbre){
+                System.out.println(i + "\t" + e.numeroCarte + "\t\t\t" + e.nom + "\t" + e.prenom + "\t\t\t" + e.dateNaissance);
+            }
+            i++;
+        }
+        
     }
     
+    
+    
+    
+     public static String getHeaders(){
+        return "N° \t Identifiant \t Numero de Carte ";
+    }
+        
+        public static void afficher(int nbre){
+            int i =1;
+            System.out.println(getHeader());
+            for(Etudiant e: listeEtudiants){
+                if(i==nbre){
+                    System.out.println(i + "\t" + e.numeroCarte + "\t\t\t"  + e.nom + "\t" + e.prenom + "\t\t\t" + e.dateNaissance);
+                    
+                } i++;
+            }
+        }
+        
+
     public static void afficherTout(){
          int i=1; //compteur défini 
          System.out.println(getHeaders());

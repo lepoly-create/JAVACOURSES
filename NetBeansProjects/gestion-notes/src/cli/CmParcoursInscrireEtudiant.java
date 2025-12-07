@@ -4,19 +4,28 @@
  */
 package cli;
 
+import metier.Etudiant;
+import metier.Parcours;
+
 /**
  *
  * @author amega
  */
 public class CmParcoursInscrireEtudiant extends Commande  {
-        @Override
-    public void executer() {
-        
-        
-    }
+    private String libelle;
+    private int numeroCarte;
 
     @Override
-    public void setParametres(String[] parametres) {
+    public void executer() {
+        Parcours p = Parcours.getByLibelle(this.libelle);
+        Etudiant e = Etudiant.getNumeroCarte(this.numeroCarte);
+        p.inscrireEtudiant(e);
     }
-    
+
+   
+    public void setPararmetres(String[] parametres) {
+        this.libelle = parametres[0];
+        this.numeroCarte = Integer.parseInt(parametres[1]);
+    }
+       
 }

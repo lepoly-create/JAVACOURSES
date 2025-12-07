@@ -9,13 +9,18 @@ package cli;
  * @author amega
  */
 public class CmEtudiantSupprimer extends Commande {
-          @Override
+    private int numeroCarte;
+
+    @Override
     public void executer() {
-     
+        Etudiant.supprimer(this.numeroCarte);
     }
 
     @Override
-    public void setParametres(String[] parametres) {
+    public void setPararmetres(String[] parametres) {
+        if (parametres != null && parametres.length > 0) {
+            this.numeroCarte = Integer.parseInt(parametres[0]);
+        }
     }
     
     

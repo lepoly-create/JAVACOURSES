@@ -41,6 +41,15 @@ public class Parcours {
         
     }
     
+    public static Parcours getByLibelle(String libelle) {
+        if(libelle == null) return null;
+        for (Parcours p : liste) {
+            if (p.libelle != null && p.libelle.equalsIgnoreCase(libelle)) {
+                return p;
+            }
+        }
+        return null;
+    }
     public static String getHeader(){
         return "N° \t Identifiant \t Libelle ";
     }
@@ -49,12 +58,23 @@ public class Parcours {
          int i=1; //compteur défini 
          System.out.println(Parcours.getHeader());
          for(Parcours p : liste){ // cette syntaxe veut dire pour tout element de cette liste on appelera p de type parcours et sensuit 
-             System.out.println(i + "\t" + p);
+             System.out.println(i + "\t" + p.id + "\t\t" + p.libelle);
              i++;
          }
         
     }
     
+    /*public void inscrireEtudiant(Etudiant etudiant){
+        etudiant.setParcours(this);
+        this.etudiants.add(etudiant);
+    }*/
+
+    public void desinscrireEtudiant(Etudiant etudiant) {
+        if (etudiant == null) return;
+        if (this.etudiants.remove(etudiant)) {
+            etudiant.setParcours(null);
+        }
+    }
 
      public void afficher(){
         System.out.println(this); //ceci nous permet d'afficher un etudiant 
@@ -62,14 +82,23 @@ public class Parcours {
      
      
      
-     public void afficherEtudiant(){
+    /* public void afficherEtudiant(){
          int i=1; //compteur défini 
          System.out.println(Etudiant.getHeader());
          for(Etudiant etudiant : this.etudiants){
              System.out.println(i + "\t" + etudiant);
              i++;
          }
-     }
+     }*/
+     public void afficherEtudiant(){
+        int i = 1;
+        System.out.println(Etudiant.getHeader());
+        for(Etudiant etudiant : this.etudiants){
+            System.out.println(i + "\t" + etudiant.getNumeroCarte()+ "\t\t\t" +etudiant.getNom() + "\t" +
+                    etudiant.getPrenom() + "\t\t\t" + etudiant.getDateNaissance());
+            i++;
+        }
+    }
     
      
 

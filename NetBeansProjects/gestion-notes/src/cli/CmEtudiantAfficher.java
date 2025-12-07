@@ -11,15 +11,20 @@ import metier.Etudiant;
  * @author amega
  */
 public class CmEtudiantAfficher extends Commande {
-          @Override
+    private int indice;
+
+    @Override
     public void executer() {
-        Etudiant.afficherTout();
-     
+        if (indice != 0){
+            Etudiant.afficherIndice(indice);
+        } else {
+            Etudiant.afficherTout();
+        }
     }
 
     @Override
     public void setParametres(String[] parametres) {
+        this.indice = Integer.parseInt(parametres[0]);
     }
-    
     
 }

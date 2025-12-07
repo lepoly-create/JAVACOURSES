@@ -25,7 +25,7 @@ public class ParseurCommande {
                 commande = new CmAide();
                 break;
             case "ETU":
-                commande = new CmParcoursListerEtudiants();
+                commande = new CmParcoursListerEtudiants() ;
                 break;
             case "PARCOURS-CREER":
                 commande = new CmParcoursCreer();
@@ -34,13 +34,20 @@ public class ParseurCommande {
                 commande = new CmParcoursAfficher();
                 break;
             case "ETUDIANT-CREER":
-                commande = new CmEtudiantCreer();
+                commande = new CmEtudiantCreer() ;
                 break;
             case "ETUDIANT-AFFICHER":
                 commande = new CmEtudiantAfficher();
                 break;
-                       
-                       
+            case "ETUDIANT-MODIFIER":
+                commande = new CmEtudiantModifier();
+                break;
+            case "ETUDIANT- SUPPRIMER":
+                commande = new CmEtudiantSupprimer();
+                break;
+            case "ET-PC-IN":
+                commande = new CmParcoursInscrireEtudiant();
+                break;             
             default:
                 commande = new CmInconnue();
         }

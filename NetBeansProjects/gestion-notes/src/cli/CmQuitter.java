@@ -4,6 +4,7 @@
  */
 package cli;
 
+import cli.Commande;
 import java.util.Scanner;
 
 /**
@@ -16,10 +17,10 @@ public class CmQuitter extends Commande {
     @Override
     public void executer() {
         Scanner clavier = new Scanner(System.in); 
-        System.out.println("Quitter la programme ? [0/N]");
+        System.out.println("Quitter le programme ? [0/N]");
         String reponse = clavier.next().toUpperCase(); // next retir juste le premier mot 
-        if(reponse.equals("0")){
-            System.out.println("\n A bientôt");
+        if(reponse.equals("0")){ //compare si reponse  ==0
+            System.out.println("\n A bientôt");         
             System.exit(0);
         }
         

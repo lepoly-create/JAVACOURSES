@@ -6,11 +6,7 @@ package gestion.notes;
 
 import cli.Commande;
 import cli.ParseurCommande;
-import java.time.LocalDate;
 import java.util.Scanner;
-import metier.Etablissement;
-import metier.Etudiant;
-import metier.Parcours;
 
 /**
  *
@@ -37,20 +33,18 @@ public class Main {
         System.out.println("\n Tapez votre commande : ");
         
         while(true){
+            String chemin = "\nLePoly-Create:~" 
+                    + "Gestionnaire d'inscription \n"
+                    + "~~$ ";
+            System.out.println(chemin);
             String strCmde =  clavier.nextLine();
+            System.out.println(" ");
             Commande commande = parseur.parser(strCmde);
 
             commande.executer();
         
         }
-        
-      
-        
-        
-        
-        
-        
-        
+ 
     }
     
     

@@ -11,18 +11,18 @@ package metier;
 public class Ordinateur {
     private String marque;
     private int numeroSerie;
-    private Etudiant étudiant;
+    private Etudiant etudiant;
     
     
    public Ordinateur(){
        
    }
     public Etudiant getEtudiant(){
-        return this.étudiant;
+        return this.etudiant;
         
     }
     public void setEtudiant(Etudiant étudiant){
-        this.étudiant=étudiant;
+        this.etudiant=étudiant;
     }
     
     
