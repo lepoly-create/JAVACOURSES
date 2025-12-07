@@ -42,7 +42,7 @@ public class ParseurCommande {
             case "ETUDIANT-MODIFIER":
                 commande = new CmEtudiantModifier();
                 break;
-            case "ETUDIANT- SUPPRIMER":
+            case "ETUDIANT-SUPPRIMER":
                 commande = new CmEtudiantSupprimer();
                 break;
             case "ET-PC-IN":

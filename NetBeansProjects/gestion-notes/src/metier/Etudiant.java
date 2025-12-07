@@ -97,6 +97,28 @@ public class Etudiant {
         
     }
     
+    public static Etudiant getByNumeroCarte(int numeroCarte){
+        for(Etudiant e : listeEtudiants){
+            if(e.numeroCarte == numeroCarte){
+                return e;
+            }
+        }
+        return null;
+    }
+    
+    
+    public static boolean supprimer(int numeroCarte){
+        Etudiant e = getByNumeroCarte(numeroCarte);
+        if(e ==null){
+            return false;
+        }
+        if(e.getParcours() != null){
+            e.getParcours().desinscrireEtudiant(e);
+        }
+        return listeEtudiants.remove(e);
+    }
+    
+    
     public float getMoyenne(){
         int sommeCredits = 0;
         float moyenneAlgebrique = 0;

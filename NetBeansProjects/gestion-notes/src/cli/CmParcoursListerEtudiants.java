@@ -43,7 +43,8 @@ public  class CmParcoursListerEtudiants extends Commande  {
     }
 
 
-    public void setPararmetres(String[] parametres) {
+    @Override
+    public void setParametres(String[] parametres) {
         try {
             this.indice = Integer.parseInt(parametres[0]);
         } catch (NumberFormatException ex) {
