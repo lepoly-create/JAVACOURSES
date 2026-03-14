@@ -3,8 +3,11 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/amega/OneDrive/Documents/NetBeansProjects/gestion-fichier/src/gestion/fichier/Main.java</file>
-            <file>file:/C:/Users/amega/OneDrive/Documents/NetBeansProjects/gestion-fichier/src/gestion/fichier/metier/Fichier.java</file>
+            <file>file:/C:/Users/amega/OneDrive/Documents/JAVACOURSES/NetBeansProjects/gestion-fichier/src/gestion/fichier/metier/Repertoire.java</file>
+            <file>file:/C:/Users/amega/OneDrive/Documents/JAVACOURSES/NetBeansProjects/gestion-fichier/src/gestion/fichier/metier/FichierSimple.java</file>
+            <file>file:/C:/Users/amega/OneDrive/Documents/JAVACOURSES/NetBeansProjects/gestion-fichier/src/gestion/fichier/metier/Fichier.java</file>
+            <file>file:/C:/Users/amega/OneDrive/Documents/JAVACOURSES/NetBeansProjects/gestion-fichier/src/gestion/fichier/Main.java</file>
+            <file>file:/C:/Users/amega/OneDrive/Documents/JAVACOURSES/NetBeansProjects/gestion-fichier/src/gestion/fichier/cli/ParseurCommande.java</file>
         </group>
     </open-files>
 </project-private>

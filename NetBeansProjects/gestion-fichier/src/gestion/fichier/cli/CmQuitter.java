@@ -19,7 +19,7 @@ public class CmQuitter extends Commande {
         Scanner clavier = new Scanner(System.in); 
         System.out.println("Quitter le programme ? [0/N]");
         String reponse = clavier.next().toUpperCase(); // next retir juste le premier mot 
-        if(reponse.equals("0")){ //compare si reponse  ==0
+        if(reponse.equals("O")){ //compare si reponse  ==0
             try{
                 Fichier.sauvegarder();
             } catch (Exception e){

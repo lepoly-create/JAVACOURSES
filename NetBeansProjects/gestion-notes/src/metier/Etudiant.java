@@ -135,7 +135,16 @@ public class Etudiant {
     public void afficher(){
         System.out.println(this); //ceci nous permet d'afficher un etudiant 
     }
+    // commande pour modifier
     
+    public static Etudiant getNumeroCarte(int numeroCarte){
+        for(Etudiant e : listeEtudiants){
+            if(e.numeroCarte == numeroCarte){
+                return e;
+            }
+        }
+        return null;
+    }
     
     //Accesseures
     
