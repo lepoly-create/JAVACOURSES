@@ -1,0 +1,15 @@
+# Java / NetBeans generated artifacts
+**/build/
+**/dist/
+**/target/
+
+# Compiled/binary outputs
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+
+# NetBeans local/generated metadata
+**/.netbeans_automatic_build
+**/.netbeans_update_resources
+**/nbproject/private/
